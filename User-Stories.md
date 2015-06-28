@@ -1,4 +1,3 @@
-#User Stories
 >They capture what a user does or needs to do as part of his or her job function. User stories are used as the basis for defining the functions a business system must provide, and to facilitate requirements management. They take the form of “As a (role), I can (action) so that (benefit)”; where benefit can be omitted if it is obvious.
 
 ##High Priority
