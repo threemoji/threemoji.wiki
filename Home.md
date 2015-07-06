@@ -42,9 +42,12 @@ Chats that are inactive for 3 weeks will be archived and they can be accessed fr
 <br clear="all">
 
 # Milestones
-Our goal is to complete an Android application and perhaps an iOS application if time permits.
+Our goal is to complete an Android application ~~and perhaps an iOS application if time permits~~.
 
 We've come up with some user stories sorted by level of priority: [User Stories]
+
+At milestone 2, majority of the high priority user stories have been completed.
+Users can chat with anyone in our database (currently not limited by distance) and users can change their emojis. Matching using users' locations is not yet completed.
 
 # References
 ### General utilities
@@ -79,7 +82,7 @@ An Orbital 2015 project.
 [logo]: https://github.com/threemoji/threemoji/blob/master/images/logo_green.png "threemoji"
 [ignition-presentation]: https://youtu.be/osQjStOAci0?t=1h59m10s
 
-[User Stories]: ../../wiki/User-Stories
+[User Stories]: ../User-Stories
 
 [Proto]: http://proto.io
 [LICEcap]: http://www.cockos.com/licecap/
