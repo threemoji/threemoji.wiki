@@ -1,4 +1,7 @@
-![logo]
+<img src="https://github.com/threemoji/threemoji/blob/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" align="left" width="18%">
+<img src="https://github.com/threemoji/threemoji/blob/master/images/logo_green.png" align="left" width="82%">
+<br clear="all">
+
 Threemoji is the go-to app for lonely hearts who desire simplicity. Unlike other social apps, users do not have to go through the hassle of creating an online profile - simply select three emoji and get matched. Threemoji is also distinct from other anonymous chat apps in that there is some degree of preference matching through the use of emoji, a new and fun way of describing oneself.
 
 > 1. Describe yourself in 3 emojis
@@ -79,6 +82,7 @@ Users can chat with anyone in our database (currently not limited by distance) a
 
 ---
 An Orbital 2015 project.
+[icon]: https://github.com/threemoji/threemoji/blob/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 [logo]: https://github.com/threemoji/threemoji/blob/master/images/logo_green.png "threemoji"
 [ignition-presentation]: https://youtu.be/osQjStOAci0?t=1h59m10s
 
