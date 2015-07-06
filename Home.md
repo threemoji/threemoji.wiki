@@ -86,7 +86,7 @@ An Orbital 2015 project.
 [logo]: https://github.com/threemoji/threemoji/blob/master/images/logo_green.png "threemoji"
 [ignition-presentation]: https://youtu.be/osQjStOAci0?t=1h59m10s
 
-[User Stories]: ../User-Stories
+[User Stories]: https://github.com/threemoji/threemoji/wiki/User-Stories
 
 [Proto]: http://proto.io
 [LICEcap]: http://www.cockos.com/licecap/
