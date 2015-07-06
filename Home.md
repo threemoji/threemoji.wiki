@@ -1,10 +1,9 @@
-# Threemoji
-For people who want to meet new people nearby, Threemoji is a social app that matches individuals with like-minded peers. Unlike Tinder, Threemoji matches people based on the 3 emojis they choose to describe themselves with and chats are all anonymous.
-
-# Overview
-![Threemoji][ignition-slide]
-
+![logo]
 Threemoji is the go-to app for lonely hearts who desire simplicity. Unlike other social apps, users do not have to go through the hassle of creating an online profile - simply select three emoji and get matched. Threemoji is also distinct from other anonymous chat apps in that there is some degree of preference matching through the use of emoji, a new and fun way of describing oneself.
+
+> 1. Describe yourself in 3 emojis
+2. Get matched with like-minded people near you
+3. Chat anonymously
 
 We are aiming for Apollo 11. [Ignition presentation][ignition-presentation]
 
@@ -70,7 +69,7 @@ We've come up with some user stories sorted by level of priority: [User Stories]
 
 ---
 An Orbital 2015 project.
-
+[logo]: https://github.com/threemoji/threemoji/blob/master/images/logo_green.png "threemoji"
 [ignition-slide]: https://github.com/threemoji/threemoji/blob/master/images/ignition/155.png "Threemoji"
 [ignition-presentation]: https://youtu.be/osQjStOAci0?t=1h59m10s
 [main-screen]: https://github.com/threemoji/threemoji/blob/master/images/prototype/main-screen.gif
