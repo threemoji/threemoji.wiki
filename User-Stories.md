@@ -31,6 +31,8 @@
 
 ## Medium Priority
 #### Completed
+2. [x] As a user, I can see how long ago a chat was last active.
+3. [x] As a user, I can see when a message has been sent/received.
 6. [X] As a user, I can be notified of new messages.
 
 > New messages will produce a notification. This feature, although completed, requires more refinement such as sending one notification for a group of incoming messages.
@@ -45,8 +47,7 @@
 
 #### Not completed
 1. [ ] As a user, I can see a list of people whom are nearby but not matched up with me so that I can start conversations with them.
-2. [ ] As a user, I can see how long ago a chat was last active.
-3. [ ] As a user, I can see when a message has been sent/received.
+
 4. [ ] As a user, I can tell if a message has been successfully sent so that I can resend the message if it failed to send.
 5. [ ] As a user, I can be notified of new matches.
 7. [ ] As a user, I can mute chats so that I will not be alerted if a chat has new messages.
