@@ -31,31 +31,30 @@
 
 ## Medium Priority
 #### Completed
+1. [x] As a user, I can see a list of people whom are nearby but not matched up with me so that I can start conversations with them.
 2. [x] As a user, I can see how long ago a chat was last active.
 3. [x] As a user, I can see when a message has been sent/received.
+5. [x] As a user, I can be notified of new matches.
 6. [X] As a user, I can be notified of new messages.
 
 > New messages will produce a notification. This feature, although completed, requires more refinement such as sending one notification for a group of incoming messages.
 
+7. [x] As a user, I can mute chats so that I will not be alerted if a chat has new messages.
 8. [x] As a user, I can change the definition of what it means to be nearby so that I can control how near a person needs to be to match with me.
 
 > The settings page has a preference which enables users to control this.
 
+13. [x] As a user, I can see archived chats so that inactive chats will not clutter my main chat screen.
 14. [x] As a user, I can change the time threshold that determines when a chat is archived.
 
 > The settings page has a preference which enables users to control this.
 
 #### Not completed
-1. [ ] As a user, I can see a list of people whom are nearby but not matched up with me so that I can start conversations with them.
-
 4. [ ] As a user, I can tell if a message has been successfully sent so that I can resend the message if it failed to send.
-5. [ ] As a user, I can be notified of new matches.
-7. [ ] As a user, I can mute chats so that I will not be alerted if a chat has new messages.
 9. [ ] As a user, I can block people to disable future chats with them. ~~report a person’s message so that they can be flagged as spammers.~~
 10. [ ] As an administrator, I can ban people so that they will be unable to send and receive messages.
 11. [ ] ~~As an administrator, I can see a list of people who have been reported as spammers.~~
 12. [ ] ~~As an administrator, I can see the offending message of the alleged spammers.~~
-13. [ ] As a user, I can see archived chats so that inactive chats will not clutter my main chat screen.
 
 ## Low Priority
 #### Not completed
