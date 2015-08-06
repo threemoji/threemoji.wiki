@@ -18,6 +18,8 @@
 
 > The header of the navigational drawer can be pressed to open the start page again.
 
+5. [x] As a user, I can match with new people when my location changes.
+
 6. [x] As a user, I can specify my gender so that others can be matched with me in accordance to their orientation.
 
 > The start page requires users to select their gender.
@@ -25,9 +27,6 @@
 7. [x] As a user, I can specify my preferred matched partner’s gender so that I will be matched correctly.
 
 > The settings page allows users to filter based on gender.
-
-#### Not completed
-5. [ ] As a user, I can match with new people when my location changes.
 
 ## Medium Priority
 #### Completed
