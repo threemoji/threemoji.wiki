@@ -2,6 +2,8 @@
 <img src="https://github.com/threemoji/threemoji/blob/master/images/logo_green.png" align="left" width="82%">
 <br clear="all">
 
+**Get the pre-release here: https://drive.google.com/file/d/0B8ymbXS12ONbVmJUZllzYUJIalk/view?usp=sharing**
+
 Threemoji is the go-to app for lonely hearts who desire simplicity. Unlike other social apps, users do not have to go through the hassle of creating an online profile - simply select three emoji and get matched. Threemoji is also distinct from other anonymous chat apps in that there is some degree of preference matching through the use of emoji, a new and fun way of describing oneself.
 
 > 1. Describe yourself in 3 emojis
